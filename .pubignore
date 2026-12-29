@@ -1,0 +1,7 @@
+build/
+.dart_tool/
+.DS_Store
+**/ephemeral/
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+local.properties

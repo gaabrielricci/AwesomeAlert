@@ -1,6 +1,6 @@
 name: awesome_alert
 description: A highly customizable Flutter library for creating beautiful alerts, loading indicators, image dialogues, and list alerts with ease.
-version: 1.2.1
+version: 1.2.2
 homepage: https://riccimobile.com.br
 repository: https://github.com/gaabrielricci/AwesomeAlert
 
@@ -12,7 +12,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_widget_from_html_core: ^0.17.0
+  flutter_widget_from_html_core: ^0.18.0
 
 dev_dependencies:
   flutter_test:
